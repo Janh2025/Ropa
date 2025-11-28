@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - ZapaStyle</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-shop"></i> ZapaStyle
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="productos.html">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="categorias.html">Categorías</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contacto.html">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#"><i class="bi bi-cart3"></i> <span
+                                class="badge bg-danger">3</span></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Banner de página -->
+    <div class="bg-info text-white py-5 text-center" style="margin-top: 56px;">
+        <div class="container">
+            <h1 class="display-4">Contáctanos</h1>
+            <p class="lead">Estamos aquí para ayudarte. ¡Escríbenos!</p>
+        </div>
+    </div>
+
+    <!-- Sección de contacto -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Información de contacto -->
+                <div class="col-lg-4">
+                    <div class="contact-info text-center mb-4">
+                        <i class="bi bi-geo-alt"></i>
+                        <h5>Ubicación</h5>
+                        <p>Calle 50 # 45-30<br>Medellín, Antioquia<br>Colombia</p>
+                    </div>
+
+                    <div class="contact-info text-center mb-4">
+                        <i class="bi bi-telephone"></i>
+                        <h5>Teléfono</h5>
+                        <p>+57 300 123 4567<br>+57 (4) 444 5555</p>
+                    </div>
+
+                    <div class="contact-info text-center mb-4">
+                        <i class="bi bi-envelope"></i>
+                        <h5>Correo Electrónico</h5>
+                        <p>info@zapastyle.com<br>ventas@zapastyle.com</p>
+                    </div>
+
+                    <div class="contact-info text-center">
+                        <i class="bi bi-clock"></i>
+                        <h5>Horario de Atención</h5>
+                        <p>Lunes a Viernes: 9:00 AM - 6:00 PM<br>Sábados: 10:00 AM - 4:00 PM<br>Domingos: Cerrado</p>
+                    </div>
+                </div>
+
+                <!-- Formulario de contacto -->
+                <div class="col-lg-8">
+                    <div class="card p-4">
+                        <h3 class="mb-4">Envíanos un Mensaje</h3>
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label">Nombre Completo</label>
+                            <input type="text" class="form-control" id="nombre" placeholder="Juan Pérez">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Correo Electrónico</label>
+                            <input type="email" class="form-control" id="email" placeholder="correo@ejemplo.com">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="telefono" class="form-label">Teléfono</label>
+                            <input type="tel" class="form-control" id="telefono" placeholder="+57 300 123 4567">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="asunto" class="form-label">Asunto</label>
+                            <select class="form-select" id="asunto">
+                                <option selected>Selecciona un asunto</option>
+                                <option>Consulta sobre productos</option>
+                                <option>Estado de mi pedido</option>
+                                <option>Devoluciones y cambios</option>
+                                <option>Sugerencias</option>
+                                <option>Otro</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="mensaje" rows="5"
+                                placeholder="Escribe tu mensaje aquí..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg w-100">
+                            <i class="bi bi-send"></i> Enviar Mensaje
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de preguntas frecuentes -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Preguntas Frecuentes</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="accordion" id="faqAccordion">
+                        <!-- Pregunta 1 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq1">
+                                    ¿Cuál es el tiempo de entrega?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    El tiempo de entrega es de 3 a 5 días hábiles para Medellín y de 5 a 8 días hábiles
+                                    para el resto del país.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Pregunta 2 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq2">
+                                    ¿Puedo devolver un producto?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Sí, aceptamos devoluciones dentro de los 30 días posteriores a la compra. El
+                                    producto debe estar en su empaque original y sin usar.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Pregunta 3 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq3">
+                                    ¿Tienen tienda física?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Sí, contamos con una tienda física en Medellín. Puedes visitarnos en la dirección
+                                    Calle 50 # 45-30 en el horario de atención mencionado arriba.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Pregunta 4 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq4">
+                                    ¿Qué métodos de pago aceptan?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Aceptamos tarjetas de crédito, débito, PSE, Nequi, Daviplata y pago contra entrega
+                                    en algunas ciudades.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mapa (simulado) -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Encuéntranos</h2>
+            <div class="row">
+                <div class="col-12">
+                    <div class="bg-secondary text-white text-center p-5 rounded">
+                        <i class="bi bi-map display-1 mb-3"></i>
+                        <h4>Mapa de Ubicación</h4>
+                        <p>Calle 50 # 45-30, Medellín, Antioquia, Colombia</p>
+                        <small class="text-muted">Aquí iría integrado un mapa real (Google Maps, OpenStreetMap,
+                            etc.)</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-3">ZapaStyle</h5>
+                    <p>Tu destino favorito para encontrar los mejores zapatos con estilo y calidad.</p>
+                    <div class="mt-3">
+                        <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-3">Enlaces Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50 text-decoration-none">Inicio</a></li>
+                        <li><a href="productos.html" class="text-white-50 text-decoration-none">Productos</a></li>
+                        <li><a href="categorias.html" class="text-white-50 text-decoration-none">Categorías</a></li>
+                        <li><a href="contacto.html" class="text-white-50 text-decoration-none">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-3">Contacto</h5>
+                    <p><i class="bi bi-geo-alt"></i> Medellín, Colombia</p>
+                    <p><i class="bi bi-telephone"></i> +57 300 123 4567</p>
+                    <p><i class="bi bi-envelope"></i> info@zapastyle.com</p>
+                </div>
+            </div>
+            <hr class="bg-white">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2024 ZapaStyle. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

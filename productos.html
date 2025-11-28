@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - ZapaStyle</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-shop"></i> ZapaStyle
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="productos.html">Productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="categorias.html">Categorías</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#"><i class="bi bi-cart3"></i> <span
+                                class="badge bg-danger">3</span></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Banner de página -->
+    <div class="bg-primary text-white py-5 text-center" style="margin-top: 56px;">
+        <div class="container">
+            <h1 class="display-4">Nuestros Productos</h1>
+            <p class="lead">Encuentra el calzado perfecto para ti</p>
+        </div>
+    </div>
+
+    <!-- Contenido principal -->
+    <div class="container my-5">
+        <div class="row">
+            <!-- Sidebar de filtros -->
+            <div class="col-lg-3 mb-4">
+                <div class="filter-section">
+                    <h5>Filtrar por Categoría</h5>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="mujer">
+                        <label class="form-check-label" for="mujer">Mujer</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="hombre">
+                        <label class="form-check-label" for="hombre">Hombre</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="ninos">
+                        <label class="form-check-label" for="ninos">Niños</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="deportivo">
+                        <label class="form-check-label" for="deportivo">Deportivo</label>
+                    </div>
+
+                    <hr>
+
+                    <h5>Rango de Precio</h5>
+                    <select class="form-select mb-3">
+                        <option selected>Todos los precios</option>
+                        <option>Menos de $300.000</option>
+                        <option>$300.000 - $600.000</option>
+                        <option>$600.000 - $900.000</option>
+                        <option>Más de $900.000</option>
+                    </select>
+
+                    <button class="btn btn-primary w-100">Aplicar Filtros</button>
+                </div>
+            </div>
+
+            <!-- Grid de productos -->
+            <div class="col-lg-9">
+                <div class="row g-4">
+                    <!-- Producto 1 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card product-card h-100">
+                            <div class="position-relative">
+                                <img src="nikejordan.jpg" class="product-img w-100" alt="Air Jordan">
+                                <span class="category-badge">Unisex</span>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Air Jordan 1 Retro High OG</h5>
+                                <p class="card-text text-muted">Perfectos para eventos formales</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$480.000</span>
+                                    <button class="btn btn-primary btn-sm">
+                                        <i class="bi bi-cart-plus"></i> Agregar
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 2 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card product-card h-100">
+                            <div class="position-relative">
+                                <img src="nikerojas.avif" class="product-img w-100" alt="Zapatillas Running">
+                                <span class="category-badge">Deportivo</span>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Zapatillas Running</h5>
+                                <p class="card-text text-muted">Máximo rendimiento deportivo</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$550.000</span>
+                                    <button class="btn btn-primary btn-sm">
+                                        <i class="bi bi-cart-plus"></i> Agregar
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 3 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card product-card h-100">
+                            <div class="position-relative">
+                                <img src="nikese.jpg" class="product-img w-100" alt="Nike Versair">
+                                <span class="category-badge">Hombre</span>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Nike Versair SE</h5>
+                                <p class="card-text text-muted">Estilo urbano moderno</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$855.999</span>
+                                    <button class="btn btn-primary btn-sm">
+                                        <i class="bi bi-cart-plus"></i> Agregar
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 4 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card product-card h-100">
+                            <div class="position-relative">
+                                <img src="nikeforce.avif" class="product-img w-100" alt="Nike Force">
+                                <span class="category-badge">Niños</span>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Nike Force 1 Low EasyOn</h5>
+                                <p class="card-text text-muted">Resistentes y cómodos</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$1.000.000</span>
+                                    <button class="btn btn-primary btn-sm">
+                                        <i class="bi bi-cart-plus"></i> Agregar
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 5 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card product-card h-100">
+                            <div class="position-relative">
+                                <img src="nike3.jpg" class="product-img w-100" alt="Tacones Elegantes">
+                                <span class="category-badge">Mujer</span>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Tacones Elegantes</h5>
+                                <p class="card-text text-muted">Perfectos para ocasiones especiales</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$420.000</span>
+                                    <button class="btn btn-primary btn-sm">
+                                        <i class="bi bi-cart-plus"></i> Agregar
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Producto 6 -->
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card product-card h-100">
+                            <div class="position-relative">
+                                <img src="nike2.jpg" class="product-img w-100" alt="Zapatillas Deportivas">
+                                <span class="category-badge">Deportivo</span>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Zapatillas Deportivas Pro</h5>
+                                <p class="card-text text-muted">Tecnología de última generación</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="price">$680.000</span>
+                                    <button class="btn btn-primary btn-sm">
+                                        <i class="bi bi-cart-plus"></i> Agregar
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-3">ZapaStyle</h5>
+                    <p>Tu destino favorito para encontrar los mejores zapatos con estilo y calidad.</p>
+                    <div class="mt-3">
+                        <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-3">Enlaces Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50 text-decoration-none">Inicio</a></li>
+                        <li><a href="productos.html" class="text-white-50 text-decoration-none">Productos</a></li>
+                        <li><a href="categorias.html" class="text-white-50 text-decoration-none">Categorías</a></li>
+                        <li><a href="contacto.html" class="text-white-50 text-decoration-none">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-3">Contacto</h5>
+                    <p><i class="bi bi-geo-alt"></i> Medellín, Colombia</p>
+                    <p><i class="bi bi-telephone"></i> +57 300 123 4567</p>
+                    <p><i class="bi bi-envelope"></i> info@zapastyle.com</p>
+                </div>
+            </div>
+            <hr class="bg-white">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2024 ZapaStyle. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
